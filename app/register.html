@@ -492,17 +492,6 @@ select.input-field option { background: #0e0e1a; }
   line-height: 1.7;
   max-width: 340px;
 }
-.success-overlay .api-key-display {
-  margin-top: 24px;
-  background: var(--input-bg);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 14px 20px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.85rem;
-  color: var(--accent);
-  letter-spacing: 1px;
-}
 .success-overlay .back-link {
   margin-top: 24px;
   font-size: 0.85rem;
@@ -702,7 +691,7 @@ select.input-field option { background: #0e0e1a; }
         </button>
 
         <p class="fine-print">
-          🔒 Your payment details are encrypted and stored securely. You will not be billed until you manually load balance. <a href="#">Cancel anytime</a>.
+          We're in market research. No payment will be taken — we're collecting payment intent only, not storing card details.
         </p>
       </div>
 
@@ -710,11 +699,10 @@ select.input-field option { background: #0e0e1a; }
 
     <!-- Success overlay -->
     <div class="success-overlay" id="successOverlay">
-      <div class="success-icon">🎉</div>
-      <h2>You're all set!</h2>
-      <p>Your RailRip account is active. Your free trial starts now — 1,000 requests per hour, no charge.</p>
-      <div class="api-key-display" id="apiKeyDisplay">rr_live_••••••••••••••••</div>
-      <p class="back-link">Head to the <a href="#">developer dashboard →</a></p>
+      <div class="success-icon">✓</div>
+      <h2>You're on the list.</h2>
+      <p>RailRip is still in development — we're currently in market research. We'll email you when the first release is live.</p>
+      <p style="margin-top:12px;color:var(--text-secondary);font-size:0.85rem;">No payment was taken. We only recorded that you're interested — your card details have not been stored.</p>
     </div>
 
   </div><!-- /form-wrap -->
@@ -1062,11 +1050,6 @@ async function submitStep2() {
     document.getElementById('formsViewport').style.display = 'none';
     const overlay = document.getElementById('successOverlay');
     overlay.classList.add('visible');
-    // Generate fake API key display
-    const chars = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
-    let key = 'rr_live_';
-    for (let i = 0; i < 24; i++) key += chars[Math.floor(Math.random() * chars.length)];
-    document.getElementById('apiKeyDisplay').textContent = key;
   }, 1200);
 }
 </script>

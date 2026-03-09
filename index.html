@@ -1675,17 +1675,6 @@ html { font-size: 16px; }
   line-height: 1.7;
   max-width: 340px;
 }
-.page-register .success-overlay .api-key-display {
-  margin-top: 24px;
-  background: var(--input-bg);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 14px 20px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.85rem;
-  color: var(--accent);
-  letter-spacing: 1px;
-}
 .page-register .success-overlay .back-link {
   margin-top: 24px;
   font-size: 0.85rem;
@@ -2832,7 +2821,7 @@ html { font-size: 16px; }
         <h3>Download a VNC Client</h3>
         <p>
           Users install any supported VNC client to connect to the cloud session where
-          their game runs.
+          your cheat runs.
         </p>
         <div class="vnc-badges">
           <span class="vnc-badge">TeamViewer</span>
@@ -3337,7 +3326,7 @@ html { font-size: 16px; }
         </button>
 
         <p class="fine-print">
-          🔒 Your payment details are encrypted and stored securely. 
+          We're in market research. No payment will be taken — we're collecting payment intent only, not storing card details.
         </p>
       </div>
 
@@ -3345,11 +3334,10 @@ html { font-size: 16px; }
 
     <!-- Success overlay -->
     <div class="success-overlay" id="successOverlay">
-      <div class="success-icon">🎉</div>
-      <h2>You're all set!</h2>
-      <p>Your RailRip account is active. You have 1,000 requests per hour on the free tier.</p>
-      <div class="api-key-display" id="apiKeyDisplay">rr_live_••••••••••••••••</div>
-      <p class="back-link">Head to the <a href="#">developer dashboard →</a></p>
+      <div class="success-icon">✓</div>
+      <h2>You're on the list.</h2>
+      <p>RailRip is still in development — we're currently in market research. We'll email you when the first release is live.</p>
+      <p style="margin-top:12px;color:var(--text-secondary);font-size:0.85rem;">No payment was taken. We only recorded that you're interested — your card details have not been stored.</p>
     </div>
 
   </div><!-- /form-wrap -->
@@ -4619,11 +4607,6 @@ async function submitStep2() {
     document.getElementById('formsViewport').style.display = 'none';
     const overlay = document.getElementById('successOverlay');
     overlay.classList.add('visible');
-    // Generate fake API key display
-    const chars = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
-    let key = 'rr_live_';
-    for (let i = 0; i < 24; i++) key += chars[Math.floor(Math.random() * chars.length)];
-    document.getElementById('apiKeyDisplay').textContent = key;
   }, 1200);
 }
 

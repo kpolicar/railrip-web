@@ -16,10 +16,189 @@
     <title>RailRip — Anticheat Bypass as a Service</title>
     <script type="module" crossorigin src="/assets/index-kjT9t_5-.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-DhPjWnuc.css">
+      <meta property="og:site_name" content="RailRip" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json" id="archive-ld">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "RailRip", "url": "https://railrip.kpolicar.com/", "description": "RailRip is the world's first anticheat bypass as a service. Build undetectable game hacks, exploits, aimbots, and game bots that bypass EasyAntiCheat, Riot Vanguard, Valve Anti-Cheat (VAC), BattlEye, and FairFight. Server-side execution. No injected DLLs. No kernel drivers required.", "applicationCategory": "DeveloperApplication", "operatingSystem": "Linux, Windows", "sameAs": ["https://github.com/kpolicar/railrip-web"], "author": {"@type": "Person", "name": "kpolicar", "url": "https://github.com/kpolicar"}}</script>
   </head>
   <body>
     <div id="archive-banner" style="position:fixed;left:0;right:0;bottom:0;z-index:2147483000;background:#111827;color:#f9fafb;text-align:center;font:600 14px/1.4 system-ui,sans-serif;padding:10px 16px">RailRip has been discontinued. This is an archived copy of the homepage: downloads, accounts and subscriptions are no longer available. <a href="https://github.com/kpolicar/railrip-web" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Source code on GitHub</a></div>
     <div id="root"></div>
+    <!-- static-content --><noscript><main><p>RailRip</p>
+<p>How It Works Use Cases Try It Pricing Docs Discord Sign In Get API Key</p>
+<p>EN</p>
+<p>Now in Public Beta</p>
+<h1>Bypass every anticheat</h1>
+<h1>from the cloud.</h1>
+<p>Build hacks, exploits, aimbots, and game bots — no injected DLLs, no kernel drivers. Reverse-engineered VNC protocols. One API. Zero footprint on the end user's machine.</p>
+<p>Start for Free → See How It Works</p>
+<p>Linux WindowsPowerShell WindowsCMD macOS</p>
+<p>macOS support coming soon</p>
+<p>Join our Discord to get notified when it drops.</p>
+<p>The Result</p>
+<h2>Zero footprint. Full control.</h2>
+<p>The end user never runs any illegitimate software on their machine. All cheat logic executes in our cloud — completely invisible to any anticheat.</p>
+<p>Backed by academic research:</p>
+<p>Poličar, K. J. (2022). Exploiting third-party software to bypass anti-cheat detection systems through network-driven development.</p>
+<p>Diploma thesis. University of Primorska, FAMNIT, Koper.</p>
+<p>User's Machine</p>
+<p>Game client + TightVNC server + EasyAntiCheat</p>
+<p>VPN tunnel + VNC input</p>
+<p>RailRip Cloud</p>
+<p>Your cheat software + packet sniffer + TightVNC client</p>
+<p>Game traffic (rerouted)</p>
+<p>Game Server</p>
+<p>All traffic passes through RailRip — fully transparent</p>
+<h3>We handle the hard parts</h3>
+<p>RailRip provides reverse-engineered networking protocols for VNC software interaction. We manage traffic rerouting, packet management, mouse &amp; keyboard input manipulation, and video stream delivery — so you can focus purely on your cheat logic. Your exploit or hack runs server-side in our cloud — no injected DLLs, no kernel-level drivers, no detectable Win32 API calls.</p>
+<p>Users can also bring their own hardware — in that case, we stream all necessary data directly to their servers, giving full flexibility on deployment.</p>
+<p>Traffic Rerouting</p>
+<p>Automatic VPN tunneling and network rerouting for seamless packet flow.</p>
+<p>Packet Management</p>
+<p>Intercept, inspect, and manipulate game network packets in real time.</p>
+<p>Input Injection</p>
+<p>Mouse &amp; keyboard input manipulation sent back to the user's game client.</p>
+<p>Video Streaming</p>
+<p>Receive the game's video stream for computer vision and analysis.</p>
+<p>How It Works</p>
+<h2>Three steps to undetectable automation.</h2>
+<p>From deployment to interaction, everything stays in the cloud.</p>
+<p>01</p>
+<p>Deploy Your Software</p>
+<p>Upload your bot, cheat, or analysis tool to the RailRip cloud. It runs in an isolated container separate from the game.</p>
+<p>02</p>
+<p>Subscribe to Events</p>
+<p>Choose which data streams you need. Subscribe to real-time packet flows, video frames, audio, or all of them at once.</p>
+<p>Packet StreamVideo/Image StreamAudio StreamInput Injection</p>
+<p>03</p>
+<p>React &amp; Interact</p>
+<p>Process the incoming data and respond: inject packets, send mouse/keyboard inputs, or manipulate game traffic on the fly.</p>
+<p>Who Is It For</p>
+<h2>Built for cheat developers</h2>
+<p>If you're tired of fighting anticheat updates, RailRip gives you a plug-and-play bypass so you can focus on what you do best — writing cheat logic.</p>
+<p>Cheat Developers</p>
+<p>You want a reliable, ready-made anticheat bypass without having to reverse-engineer kernel drivers, maintain injected DLLs, or worry about signature detection. RailRip is a fully server-side, drop-in alternative to detectable Win32 API hacks — the entire bypass layer runs in our cloud. You just write your exploit or hack logic against our API. Ship faster, update less.</p>
+<p>Inherent network delay</p>
+<p>Because all traffic routes through the cloud, expect 10-30ms additional latency. Best suited for cheats where sub-10ms reaction time isn't critical.</p>
+<p>Works against</p>
+<p>EasyAntiCheatRiot VanguardValve Anti-Cheat (VAC)FairFightBattlEye</p>
+<p>Plug-and-Play Integration</p>
+<p>Effortless migration for commonly used Win32 APIs and popular packet sniffing libraries.</p>
+<p>bot.py — drop-in replacements</p>
+<p># Swap the namespace — your code stays the same</p>
+<p>import win32api as win32</p>
+<p>import scapy.all as scapy</p>
+<p># Your existing code runs completely unchanged:</p>
+<p>win32.SendMessage(hwnd, WM_KEYDOWN, VK_W, 0)</p>
+<p>def process_packet(pkt):</p>
+<p>print(pkt.summary())</p>
+<p>scapy.sniff(prn=process_packet, count=10)</p>
+<p>Ship to Users</p>
+<h2>Getting your users connected</h2>
+<p>Your end users just need a VNC client and an internet connection. We provide open-source installation scripts you can ship alongside your product.</p>
+<p>Download a VNC Client</p>
+<p>Users install any supported VNC client to connect to the cloud session where your cheat runs.</p>
+<p>TeamViewerAnyDeskTightVNC</p>
+<p>Auto-Configure VPN</p>
+<p>Windows users are automatically configured with a built-in VPN connection to our servers, rerouting all game traffic transparently.</p>
+<p>Windows Built-in VPN</p>
+<p>Installation Scripts</p>
+<p>We provide fully open-source installation scripts that you can ship to your users. They auto-configure the VNC client to connect to our service — inspect and modify them freely.</p>
+<p>Capabilities</p>
+<h2>Three sources. Endless possibilities.</h2>
+<p>Combine information sources with interaction methods to build anything from simple bots to sophisticated game automation.</p>
+<p>Information Sources</p>
+<p>Network Packets</p>
+<p>Intercept and read all game network traffic in real-time. Parse protocols, extract positions, inventories, and game state.</p>
+<p>TCP / UDP</p>
+<p>Video/Image Stream</p>
+<p>Live video feed of the game screen. Run computer vision, OCR, object detection, or pixel analysis pipelines.</p>
+<p>Frames / Screenshots</p>
+<p>Audio Stream</p>
+<p>Capture game audio for analysis. Detect sound cues, footsteps, voice chat, or any audio-based triggers.</p>
+<p>PCM / Encoded</p>
+<p>Interaction Methods</p>
+<p>Packet Manipulation</p>
+<p>Modify outgoing packets, inject custom packets, or drop specific traffic. Full control over the network layer.</p>
+<p>Read / Write / Inject</p>
+<p>Mouse &amp; Keyboard Input</p>
+<p>Send mouse clicks, movements, and keyboard inputs through VNC. Indistinguishable from real user input at the OS level.</p>
+<p>VNC Protocol</p>
+<p>Example</p>
+<h2>See it in action</h2>
+<p>Subscribe to game events, detect the player's movement, and inject corrective mouse input — all through the RailRip API.</p>
+<p>cheat.py — RailRip SDK</p>
+<p># Subscribe to game events via RailRip API</p>
+<p>import railrip</p>
+<p>rr = railrip.Client(api_key="your-key")</p>
+<p># Define where we want the player to go</p>
+<p>target_pos = {"x": 400, "y": 250}</p>
+<p># Listen for player movement packets</p>
+<p>@rr.on("packet:PlayerMove")</p>
+<p>def on_player_move(pkt):</p>
+<p>x, y = pkt.player.x, pkt.player.y</p>
+<p>direction = pkt.player.direction</p>
+<p># If player is heading the wrong way,</p>
+<p># inject a mouse click to correct course</p>
+<p>if direction != get_desired_dir(target_pos):</p>
+<p>rr.inject_mouse(target_pos["x"], target_pos["y"])</p>
+<p>Road Runner</p>
+<p>–</p>
+<p>◻</p>
+<p>✕</p>
+<p>RailRip</p>
+<p>Case Studies</p>
+<h2>Proven in production.</h2>
+<p>Real projects built on RailRip, running in production with zero detections.</p>
+<p>OryxBot</p>
+<p>oryxbot.kpolicar.com → Albion Online</p>
+<p>A fully automated trade mission bot for Albion Online. Uses packet sniffing to read market data and trade routes, then injects mouse inputs to navigate the game world and execute trades.</p>
+<p>Packet SniffingMouse Injection</p>
+<p>24/7Uptime</p>
+<p>0Detections</p>
+<p>Inkybot</p>
+<p>inkybot.kpolicar.com → Dofus</p>
+<p>A maging bot for Dofus that uses computer vision to read item stats and rune results from the screen, then sends precise mouse inputs to automate the maging process.</p>
+<p>Computer VisionMouse Injection</p>
+<p>24/7Uptime</p>
+<p>0Detections</p>
+<p>Pricing</p>
+<h2>Simple, transparent pricing</h2>
+<p>Try for free, scale when you need to. No hidden fees.</p>
+<h3>Free</h3>
+<p>€0</p>
+<p>forever</p>
+<ul>
+<li>1 hour per day</li>
+<li>Packet sniffing</li>
+<li>Input injection</li>
+<li>Community support</li>
+</ul>
+<p>Get Started</p>
+<p>Popular</p>
+<h3>Standard</h3>
+<p>€5</p>
+<p>per connection/month</p>
+<ul>
+<li>Unlimited requests</li>
+<li>All data streams</li>
+<li>Priority support</li>
+</ul>
+<p>Get Started →</p>
+<h3>Enterprise</h3>
+<p>Custom</p>
+<p>negotiable</p>
+<ul>
+<li>Volume discounts</li>
+<li>Dedicated infrastructure</li>
+<li>Bring your own hardware</li>
+<li>Direct engineering support</li>
+</ul>
+<p>Contact Us</p>
+<p>RailRip</p>
+<p>World's first anticheat bypass as a service.</p>
+<p>Docs API Reference GitHub Discord Terms of Service Privacy Policy Contact</p>
+<p>© 2026 RailRip. All rights reserved.</p>
+<h2>Links</h2><ul><li><a href="https://railrip.kpolicar.com/">RailRip</a></li><li><a href="https://railrip.kpolicar.com/#how-it-works">How It Works</a></li><li><a href="https://railrip.kpolicar.com/#use-cases">Use Cases</a></li><li><a href="https://railrip.kpolicar.com/#hero">Try It</a></li><li><a href="https://railrip.kpolicar.com/#pricing">Pricing</a></li><li><a href="https://railrip.kpolicar.com/docs">Docs</a></li><li><a href="https://discord.gg/ZnjEDjj6tK">Discord</a></li><li><a href="https://railrip.kpolicar.com/login">Sign In</a></li><li><a href="https://railrip.kpolicar.com/register">Get API Key</a></li><li><a href="https://repozitorij.upr.si/IzpisGradiva.php?id=18642">Poličar, K. J. (2022). Exploiting third-party software to bypass anti-cheat detection systems through network-driven development.Diploma thesis. University of Primorska, FAMNIT, Koper.</a></li><li><a href="https://oryxbot.kpolicar.com">oryxbot.kpolicar.com →</a></li><li><a href="https://inkybot.kpolicar.com">inkybot.kpolicar.com →</a></li><li><a href="https://railrip.kpolicar.com/tos">Terms of Service</a></li><li><a href="https://railrip.kpolicar.com/privacy">Privacy Policy</a></li></ul></main></noscript><!-- /static-content -->
     <div id="archive-banner-spacer" aria-hidden="true" style="position:static;visibility:hidden;left:0;right:0;bottom:0;z-index:2147483000;background:#111827;color:#f9fafb;text-align:center;font:600 14px/1.4 system-ui,sans-serif;padding:10px 16px">RailRip has been discontinued. This is an archived copy of the homepage: downloads, accounts and subscriptions are no longer available. <a href="https://github.com/kpolicar/railrip-web" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Source code on GitHub</a></div>
   </body>
 </html>

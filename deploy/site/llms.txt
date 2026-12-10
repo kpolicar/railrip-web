@@ -1,0 +1,20 @@
+# RailRip
+
+> RailRip was an "anticheat bypass as a service" API for building game bots and automation that run server-side, outside the player's machine. It was discontinued in 2026; this is an archived copy of its landing page (formerly railrip.com). Downloads, accounts and subscriptions are no longer available.
+
+The end user's machine runs only the game, a TightVNC server and a VPN tunnel; RailRip's cloud reroutes the game traffic, sniffs packets, and sends mouse and keyboard input back over VNC, so no DLLs are injected and no kernel drivers are needed. The approach is based on the diploma thesis "Exploiting third-party software to bypass anti-cheat detection systems through network-driven development" (Poličar, University of Primorska, 2022).
+
+## Pages
+
+- [Home](https://railrip.kpolicar.com/): how it works, use cases, pricing, case studies
+- [Docs](https://railrip.kpolicar.com/docs): API documentation
+- [Home (Russian)](https://railrip.kpolicar.com/ru)
+
+## Source
+
+- [Source code on GitHub](https://github.com/kpolicar/railrip-web)
+
+## Related
+
+- [OryxBot](https://oryxbot.kpolicar.com/): Albion Online bot, a RailRip case study
+- [Inkybot](https://inkybot.kpolicar.com/): Dofus maging bot, a RailRip case study
